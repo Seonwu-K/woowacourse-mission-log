@@ -9,15 +9,15 @@
   - 정적 팩토리 메서드와 캐싱
 - 확장하기 쉬운 코드와 필요 없는 코드를 미리 써두는 것의 구분 (YAGNI)
 - 테스트하기 어려운 코드를 설계 문제의 신호로 보는 연습
-- JDBC와 H2를 이용한 게임 저장, 이어하기
+- JDBC와 H2를 이용한 게임 저장, 이어하기 (도메인이 저장소 구현을 모르게 나누기)
 - 페어 프로그래밍과 코드 리뷰를 통해 내 판단의 근거를 설명하는 연습
 
-| Project       | Repository                                                              | Pull Requests                                                                                                                                                         |
-| ------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Gemini 웹앱 출시 | [gemini-canvas-mission](https://github.com/Seonwu-K/gemini-canvas-mission) | [사용자가 있는 Gemini 웹앱 출시하기](https://github.com/woowacourse/gemini-canvas-mission/pull/26)                                                                                |
-| 블랙잭           | [java-blackjack](https://github.com/Seonwu-K/java-blackjack/tree/step2)   | [사이클1 - 블랙잭 게임 실행](https://github.com/woowacourse/java-blackjack/pull/941)</br>[사이클2 - 블랙잭 베팅](https://github.com/woowacourse/java-blackjack/pull/1107)                     |
-| Today I Learn | [web-today-i-learn](https://github.com/Seonwu-K/web-today-i-learn)       | [Today I Learn 페이지 만들기](https://github.com/woowacourse/web-today-i-learn/pull/60)                                                                                     |
-| 장기            | [java-janggi](https://github.com/Seonwu-K/java-janggi/tree/step2)         | [사이클1 - 보드 초기화 + 기물 이동](https://github.com/woowacourse/java-janggi/pull/256)</br>[사이클2 - 기물 확장 + DB 적용](https://github.com/woowacourse/java-janggi/pull/351)          |
+| Project | Repository | Pull Requests | 학습 정리 |
+| ------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| Gemini 웹앱 출시 | [gemini-canvas-mission](https://github.com/Seonwu-K/gemini-canvas-mission) | [사용자가 있는 Gemini 웹앱 출시하기](https://github.com/woowacourse/gemini-canvas-mission/pull/26) | - |
+| 블랙잭 | [java-blackjack](https://github.com/Seonwu-K/java-blackjack/tree/step2) | [사이클1 - 블랙잭 게임 실행](https://github.com/woowacourse/java-blackjack/pull/941)</br>[사이클2 - 블랙잭 베팅](https://github.com/woowacourse/java-blackjack/pull/1107) | [학습 정리](missions/L1-blackjack.md) |
+| Today I Learn | [web-today-i-learn](https://github.com/Seonwu-K/web-today-i-learn) | [Today I Learn 페이지 만들기](https://github.com/woowacourse/web-today-i-learn/pull/60) | - |
+| 장기 | [java-janggi](https://github.com/Seonwu-K/java-janggi/tree/step2) | [사이클1 - 보드 초기화 + 기물 이동](https://github.com/woowacourse/java-janggi/pull/256)</br>[사이클2 - 기물 확장 + DB 적용](https://github.com/woowacourse/java-janggi/pull/351) | [학습 정리](missions/L1-janggi.md) |
 
 ### 학습 로그
 #### 테코톡
@@ -34,18 +34,18 @@
   - DAO와 Repository의 차이
   - 응답 DTO 분리, 도메인이 에러 응답 구조를 모르게 하기
 - API 설계 기준 (엔드포인트, 상태 코드, 에러 응답과 ErrorCode)
-- `@RestControllerAdvice`와 Bean Validation을 이용한 예외 처리
+- `@RestControllerAdvice`와 Bean Validation을 이용한 예외 처리, Repository에서 비즈니스 예외를 판단하지 않기
 - 트랜잭션 경계를 유스케이스의 작업 단위로 보는 관점
 - UNIQUE 제약을 이용한 동시성 제어와 동시성 테스트 (`ExecutorService`, `CountDownLatch`)
 - N+1 쿼리와 쿼리 비용
 - JPA로 전환하며 영속성 컨텍스트(1차 캐시, 변경 감지, 쓰기 지연)와 fetch join 학습
 - 학습 범위와 시간 제한을 정하고 학습 로그를 남기는 학습법 만들기
 
-| Project    | Repository                                                                                        | Pull Requests                                                                                                                                                                                                                                                      |
-| ---------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 방탈출 예약 관리  | [spring-roomescape-admin](https://github.com/Seonwu-K/spring-roomescape-admin/tree/seonwu-k)      | [방탈출 예약 관리](https://github.com/woowacourse/spring-roomescape-admin/pull/437)                                                                                                                                                                                  |
-| 방탈출 사용자 예약 | [spring-roomescape-member](https://github.com/Seonwu-K/spring-roomescape-member/tree/step2)       | [사이클1 - 테마 + 사용자 예약](https://github.com/woowacourse/spring-roomescape-member/pull/341)</br>[사이클2 - 예약 변경/취소와 에러 처리](https://github.com/woowacourse/spring-roomescape-member/pull/456)                                                                        |
-| 방탈출 예약 대기  | [spring-roomescape-waiting](https://github.com/Seonwu-K/spring-roomescape-waiting/tree/jpa-mission) | [사이클1 - 예약 대기](https://github.com/woowacourse/spring-roomescape-waiting/pull/370)</br>[사이클2 - 예약 대기 승인](https://github.com/woowacourse/spring-roomescape-waiting/pull/511)</br>[JPA 방탈출 예약 대기](https://github.com/woowacourse/spring-roomescape-waiting/pull/576) |
+| Project | Repository | Pull Requests | 학습 정리 |
+| ---------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
+| 방탈출 예약 관리 | [spring-roomescape-admin](https://github.com/Seonwu-K/spring-roomescape-admin/tree/seonwu-k) | [방탈출 예약 관리](https://github.com/woowacourse/spring-roomescape-admin/pull/437) | [학습 정리](missions/L2-roomescape-admin.md) |
+| 방탈출 사용자 예약 | [spring-roomescape-member](https://github.com/Seonwu-K/spring-roomescape-member/tree/step2) | [사이클1 - 테마 + 사용자 예약](https://github.com/woowacourse/spring-roomescape-member/pull/341)</br>[사이클2 - 예약 변경/취소와 에러 처리](https://github.com/woowacourse/spring-roomescape-member/pull/456) | [학습 정리](missions/L2-roomescape-member.md) |
+| 방탈출 예약 대기 | [spring-roomescape-waiting](https://github.com/Seonwu-K/spring-roomescape-waiting/tree/jpa-mission) | [사이클1 - 예약 대기](https://github.com/woowacourse/spring-roomescape-waiting/pull/370)</br>[사이클2 - 예약 대기 승인](https://github.com/woowacourse/spring-roomescape-waiting/pull/511)</br>[JPA 방탈출 예약 대기](https://github.com/woowacourse/spring-roomescape-waiting/pull/576) | [학습 정리](missions/L2-roomescape-waiting.md) |
 
 ### 학습 로그
 #### 글쓰기
